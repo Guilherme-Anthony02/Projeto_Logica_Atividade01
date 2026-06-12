@@ -6,29 +6,26 @@
     <title>Questão 01</title>
 
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/scripts_questao04.js" defer></script>   
+    <script src="js/scripts_questao05.js" defer></script>   
   
 
 </head>
 
 <body>
     <div id="geral">
-        <h3>Entrar com Nome, 3 notas de um aluno. Ache a média. Caso
-            a média seja maior ou igual a 6, apresentar o texto
-            Aprovado, caso contrário apresentar o texto Reprovado</h3>
+        <h3>Escreva um programa que leia as medidas dos lados de um
+    triângulo e escreva se ele é equilátero, isósceles ou
+    escaleno.</h3>
 
         <form id="formulario">
-        <label for="nome">Digite o seu nome</label>
-        <input type="text" name="nome" id="nome">
+        <label for="lado1">Digite a medida do 1º lado</label>
+        <input type="number" name="lado1" id="lado1" step="0.1" required>
 
-        <label for="nota1">Digite a sua 1º nota</label>
-        <input type="text" name="nota1" id="nota1">
+        <label for="lado2">Digite a medida do 2º lado</label>
+        <input type="number" name="lado2" id="lado2" step="0.1" required>
 
-        <label for="nota2">Digite a sua 2º nota</label>
-        <input type="text" name="nota2" id="nota2">
-
-        <label for="nota3">Digite a sua 3º nota</label>
-        <input type="text" name="nota3" id="nota3">
+        <label for="lado3">Digite a medida do 3º lado</label>
+        <input type="number" name="lado3" id="lado3" step="0.1" required>
 
         <button type="submit"> Calcular </button>
         <button type="reset"> Limpar </button>
