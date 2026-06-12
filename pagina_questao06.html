@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questão 06</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/scripts_questao06.js" defer></script>
+</head>
+<body>
+
+    <div id="geral">
+        <h3>6. Escreva um programa que leia o nome, o peso e a altura de um paciente, calcule o seu IMC e apresente a sua faixa de risco.</h3>
+
+        <form id="formulario">
+            <label for="nome">Digite o nome do paciente</label>
+            <input type="text" name="nome" id="nome" required>
+
+            <label for="peso">Digite o peso (ex: 75.5)</label>
+            <input type="number" name="peso" id="peso" step="0.01" required>
+
+            <label for="altura">Digite a altura (ex: 1.75)</label>
+            <input type="number" name="altura" id="altura" step="0.01" required>
+
+            <button type="submit">Calcular</button>
+            <button type="reset">Limpar</button>
+        </form>
+
+        <div id="resultado"></div>
+    </div>
+
+</body>
+</html>
