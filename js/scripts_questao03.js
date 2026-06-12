@@ -11,7 +11,7 @@ formDados.addEventListener('submit', (evt) => {
 //Distância a ser percorrida; consumo médio do veículo; o preço do litro do combustível.    
     let distancia = parseFloat(form_num.get('num1'))
     let consumo = parseFloat(form_num.get('num2'))
-    let preco = parseFloat(form_num.get(num3))
+    let preco = parseFloat(form_num.get('num3'))
 
     let combustivelNecessario  = distancia / consumo * preco
     let valorTotal = distancia
